@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Site — Demo</title>
+  <meta name="description" content="A simple responsive website built with HTML, CSS and JavaScript." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">SimpleSite</a>
+
+      <button id="navToggle" class="nav-toggle" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Fast & Simple Websites</h1>
+          <p>Lightweight, accessible, and responsive — a minimal starter template to build from.</p>
+          <p class="cta-row">
+            <a class="btn primary" href="#features">See Features</a>
+            <a class="btn ghost" href="#contact">Contact Us</a>
+          </p>
+        </div>
+        <div class="hero-illustration" aria-hidden="true">
+          <!-- simple decorative SVG -->
+          <svg width="220" height="160" viewBox="0 0 220 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="10" width="208" height="120" rx="12" fill="currentColor" opacity="0.08"/>
+            <circle cx="70" cy="60" r="28" fill="currentColor" opacity="0.12"/>
+            <rect x="120" y="40" width="72" height="12" rx="6" fill="currentColor" opacity="0.12"/>
+            <rect x="120" y="64" width="50" height="10" rx="5" fill="currentColor" opacity="0.08"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Features</h2>
+        <p class="lead">Small but useful features to get you started.</p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Responsive</h3>
+            <p>Layouts that work well on phone, tablet and desktop without extra effort.</p>
+          </article>
+
+          <article class="card">
+            <h3>Accessible</h3>
+            <p>Semantic markup and keyboard-friendly controls help accessibility out of the box.</p>
+          </article>
+
+          <article class="card">
+            <h3>Automatable</h3>
+            <p>Easy to connect with CI/CD systems (Jenkins, GitHub Actions) to deploy automatically.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="lead">Send us a message — validation is client-side for demo purposes.</p>
+
+        <form id="contactForm" class="form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required minlength="2" />
+            <small class="error" id="nameError" aria-live="polite"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+            <small class="error" id="emailError" aria-live="polite"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="5"></textarea>
+            <small class="error" id="messageError" aria-live="polite"></small>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> SimpleSite — Built with HTML, CSS & JavaScript</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
